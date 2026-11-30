@@ -1,676 +1,407 @@
-<!DOCTYPE HTML>
+<!doctype html>
 <html lang="en">
-
-<style>
-  .motto-wrap { text-align: center; }
-  .motto {
-    font-family: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
-    font-style: italic;
-    font-weight: 500;
-    font-size: 12pt;
-    letter-spacing: 0.01em;
-    color: #4a4a4a;
-    background-color: #f7f6f4;
-    padding: 0.85rem 1.25rem;
-    border-radius: 6px;
-    border-left: 3px solid #c8c2b8;
-    display: block;
-    margin: 14px auto;
-    max-width: 720px;
-    line-height: 1.55em;
-    text-align: center;
-  }
-  .motto a {
-    text-decoration: underline;
-    text-underline-offset: 2px;
-    color: inherit;
-  }
-  .motto .smile {
-    font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
-    font-style: normal;
-    font-weight: normal;
-    font-size: 1.05em;
-    margin-left: 0.2em;
-    vertical-align: -0.05em;
-  }
-</style>
-
 <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    <!-- Hi, Rishab Here. Please DELETE the two <script> tags below if you use this HTML, otherwise my analytics will track your page -->
-    <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XMFMRXFF8Z"></script>
-    <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() { dataLayer.push(arguments); }
-        gtag('js', new Date());
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Hanqing Zhu">
+  <meta name="description" content="Hanqing Zhu | Member of Technical Staff at OpenAI">
+  <title>Hanqing Zhu</title>
+  <link rel="icon" type="image/jpeg" href="images/fubao_head.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&amp;family=Lato:ital,wght@0,400;0,700;1,400&amp;display=swap">
+  <link rel="stylesheet" href="stylesheet.css">
+  <!-- Hi, Rishab Here. Please DELETE the two <script> tags below if you use this HTML, otherwise my analytics will track your page -->
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XMFMRXFF8Z"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
 
-        gtag('config', 'G-XMFMRXFF8Z');
-    </script>
-
-    <title>Hanqing Zhu</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
-    <link href="css/bootstrap.min.css" rel="stylesheet" media="screen">
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
-
-    <meta name="author" content="Hanqing Zhu">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="Description" content="Hanqing Zhu | Member of Technical Staff at xAI | RL Science and Coding RL">
-
-    <!-- <link rel="stylesheet" type="text/css" href="stylesheet.css"> -->
-    <link rel="icon" type="image/png" href="images/fubao_head.jpg">
+    gtag('config', 'G-XMFMRXFF8Z');
+  </script>
 </head>
 
-<body class="bg_colour">
-    <table border=0 class="bg_colour"
-        style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-        <tbody>
-            <tr style="padding:0px">
-                <td style="padding:0px">
+<body>
+  <main class="page">
+    <header class="intro">
+      <div class="intro-heading">
+        <h1>Hanqing Zhu <span lang="zh-Hans">朱汉卿</span></h1>
+        <nav class="section-nav" aria-label="On this page">
+          <a href="#experience">Experience</a>
+          <a href="#publications">Publications</a>
+          <a href="#honors">Honors</a>
+          <a href="#cats">My Cats</a>
+        </nav>
+      </div>
 
-                    <!-- Name tab -->
-                    <table border=0 class="bg_colour"
-                        style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-                        <tbody>
+      <div class="profile">
+        <a class="portrait" href="images/hanqing.jpg">
+          <img src="images/hanqing.jpg" alt="Hanqing Zhu" width="935" height="935" fetchpriority="high">
+        </a>
+        <div class="profile-meta">
+          <p>Member of Technical Staff</p>
+          <a class="profile-affiliation" href="https://openai.com/" target="_blank" rel="noopener">OpenAI</a>
+          <div class="profile-links">
+            <a href="mailto:hqzhu@utexas.edu" target="_blank" rel="noopener">Email</a>
+            <a href="data/cv.pdf" target="_blank" rel="noopener">CV</a>
+            <a href="https://scholar.google.com/citations?user=myMcrNEAAAAJ" target="_blank" rel="noopener">Scholar</a>
+            <a href="https://x.com/zhu_hanqing666" target="_blank" rel="noopener">Twitter</a>
+          </div>
+        </div>
+      </div>
 
+      <div class="intro-copy">
+        <p>I currently research at <a href="https://openai.com/">OpenAI</a>.</p>
+        <p>Previously, I worked on RL Science and Coding RL Bigrun at <a href="https://x.ai/">xAI</a>. I made fundamental contributions to Grok 4.5 and 4.6, driving our biggest performance leaps through <a href="https://x.com/zhu_hanqing666/status/2074939587345199421?s=20" target="_blank" rel="noopener">real RL scaling and core algorithmic changes</a> (recognized with <a href="#honors">two SpaceX awards</a>). Specifically, I studied how to train Grok stably and efficiently at scale, push the Pareto frontier for reasoning speed and quality, and strengthen its long-horizon agent capabilities.</p>
+        <p>I earned my Ph.D. in ECE from <a href="https://www.utexas.edu/">UT Austin</a>, advised by Prof. <a href="http://www.ece.utexas.edu/~dpan/">David Z. Pan</a> and Prof. <a href="http://www.mrc.utexas.edu/people/faculty/ray-chen">Ray T. Chen</a>. I also worked closely with Prof. <a href="https://www.vita-group.space/pi">Zhangyang "Atlas" Wang</a> on efficient AI.</p>
+        <p>Previously, I received my bachelor's degree from <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a> with highest honor in 2020.</p>
+        <p>I was recognized as the <a href="https://www.sigarch.org/rising-stars-in-machine-learning-systems/">ML and Systems Rising Star</a> in 2025, received MLSys'25 <a href="https://mlsys.org/virtual/2025/poster/3241">Outstanding Paper Award (Honorable Mention)</a>, CVPR'25 AI4CC Workshop <a href="https://ai4cc.net/">Best Paper Award</a>, Texas ECE Achievement Award, and <a href="#honors">more honors</a>.</p>
+      </div>
+    </header>
 
-                            <tr style="padding:0px">
-                                <td style="padding:2.5%;width:40%;max-width:30%;vertical-align:middle;text-align:center">
-                                    <a href="images/hanqing.jpg">
-                                        <img style="width:100%; max-width:100%; border-radius: 50%; object-fit: cover;" 
-                                            alt="profile photo" 
-                                            src="images/hanqing.jpg" 
-                                            class="hoverZoomLink">
-                                    </a>
-                                    <p style="text-align:center; margin: 12px 0 4px 0; color: #444; font-size: 1.05em;">
-                                        Member of Technical Staff
-                                    </p>
-                                    <p style="text-align:center; margin: 0 0 10px 0; color: #666; font-size: 0.95em;">
-                                        <a href="https://x.ai/" target="_blank" style="color: inherit; text-decoration: none;">xAI</a>
-                                    </p>
-                                    <p style="text-align:center; margin: 0; line-height: 1.6; font-size: 0.9em; white-space: nowrap;">
-                                        <a href="mailto:hqzhu@utexas.edu" target="_blank">📧 Email</a>
-                                        &nbsp;|&nbsp;
-                                        <a href="data/cv.pdf" target="_blank">📄 CV</a>
-                                        &nbsp;|&nbsp;
-                                        <a href="https://scholar.google.com/citations?user=myMcrNEAAAAJ" target="_blank">🎓 Scholar</a>
-                                        &nbsp;|&nbsp;
-                                        <a href="https://x.com/zhu_hanqing666" target="_blank">🐦 Twitter</a>
-                                    </p>
-                                </td>
-                                <td style="padding:2.5%;width:60%;vertical-align:middle">
-                                    <p style="text-align:center">
-                                    <h1 style="text-align:center">
-                                        <name>Hanqing Zhu 「朱汉卿」</name>
-                                    </h1>
-                                    </p>
-                                    <p style="text-align:center">
-                                        &nbsp|&nbsp
-                                        <!-- <a href="#news" onclick=Expand("news")>News</a>
-                                        &nbsp|&nbsp -->
-                                        <a href="#experience" onclick=Expand("experience")> 📈 Experience</a>
-                                        &nbsp|&nbsp
-                                        <a href="#publications" onclick=Expand("publications")> ⭐️ Publications</a>
-                                        &nbsp|&nbsp
-                                        <a href="#honors" onclick=Expand("honors")> 🤟 Honors</a>
-                                        &nbsp|&nbsp
-                                        <a href="#cats" onclick=Expand("cats")> 🐱 My Cats</a>
-                                    </p>
-                                    <p>
-                                        I work on RL Science &amp; Coding RL Bigrun at <a href="https://x.ai/">xAI</a>. I am one of the key contributors to Grok 4.5 and Grok 4.6, working on their <a href="https://x.com/zhu_hanqing666/status/2074939587345199421?s=20" target="_blank">RL scaling and core algorithmic changes</a>—our biggest leaps. Specifically, I help Grok learn stably and efficiently, reason quickly, and strengthen its long-horizon agent capabilities.
-                                    </p>
-                                    <p>
-                                        I earned my Ph.D. in ECE from <a href="https://www.utexas.edu/">UT Austin</a>, advised by Prof. <a href="http://www.ece.utexas.edu/~dpan/">David Z. Pan</a> and Prof. <a href="http://www.mrc.utexas.edu/people/faculty/ray-chen">Ray T. Chen</a>. I also worked closely with Prof. <a href="https://www.vita-group.space/pi">Zhangyang "Atlas" Wang</a> on efficient AI.
-                                    </p>
-                                    <p>
-                                        Previously, I received my bachelor's degree from <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a> with highest honor in 2020.
-                                    </p>
-                                    <p>
-                                        I was recognized as the <a href="https://www.sigarch.org/rising-stars-in-machine-learning-systems/">ML and Systems Rising Star</a> in 2025, received MLSys'25 <a href="https://mlsys.org/virtual/2025/poster/3241">Outstanding Paper Award (Honorable Mention)</a>, CVPR'25 AI4CC Workshop <a href="https://ai4cc.net/">Best Paper Award</a>, Texas ECE Achievement Award, and <a href="#honors">more honors</a>.
-                                    </p>
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table>
-                    <blockquote class="motto">
-                                I was raised, and completed all my schooling before college, in
-                                <a href="https://www.google.com/maps/place/Zhoujia+Town,+Dazhu+County,+Dazhou,+Sichuan,+China">
-                                    a small town
-                                </a>
-                                in southwest China. 
-                                I’m grateful for the opportunities that followed; the path I’m on now was beyond anything I imagined growing up. <span role="img" aria-label="smiling face" class="smile">🙂</span>
-                    </blockquote>
+    <blockquote class="motto">
+      <span class="motto-mark" aria-hidden="true">“</span>
+      <p>I was raised, and completed all my schooling before college, in <a href="https://www.google.com/maps/place/Zhoujia+Town,+Dazhu+County,+Dazhou,+Sichuan,+China">a small town</a> in southwest China. I’m grateful for the opportunities that followed; the path I’m on now was beyond anything I imagined growing up. <span role="img" aria-label="smiling face" class="smile">🙂</span></p>
+    </blockquote>
 
-                    
-              
-                    <hr class="soft">
-                        <button style="border:0px transparent; background-color: transparent;outline:none;" type="button"
-                            class="collapsible" data-toggle="collapse" data-target="#content-research-interests">
-                            <heading>Research Interests</heading>
-                        </button>
-                        
-                        <div id="content-research-interests" class="collapse in">
-                            <p style="margin-bottom: 10px; line-height: 1.5; margin-left: 10px; margin-top: 10px;">
-                                My research aims to build efficient and scalable AI systems.
-                            </p>
-                            <ul style="list-style-type: none; padding-left: 1.6; line-height: 1.6;">
-                                <li style="margin-bottom: 5px;">
-                                    🤗 I develop more scalable algorithms for pretraining and RL by bridging foundational optimization theory
-                                </li>
-                                <li>
-                                    🤗 I push efficient AI and agent deployment
-                                </li>
-                            </ul>
-                        </div>
+    <!--
+    <details class="site-section" id="research-interests" open>
+      <summary><h2>Research Interests</h2></summary>
+      <div class="section-content" id="content-research-interests">
+        <p>My research aims to build efficient and scalable AI systems.</p>
+        <ul class="research-list">
+          <li>I develop more scalable algorithms for pretraining and RL by bridging foundational optimization theory</li>
+          <li>I push efficient AI and agent deployment</li>
+        </ul>
+      </div>
+    </details>
+    -->
 
+    <details class="site-section" id="experience" open>
+      <summary><h2>Experience</h2></summary>
+      <div class="section-content" id="content-experience">
+        <ul class="experience-list">
+          <li class="experience-item">
+            <span class="experience-period">Oct '26 – Present</span>
+            <div>
+              <h3>OpenAI <span>Member of Technical Staff</span></h3>
+            </div>
+          </li>
+          <li class="experience-item">
+            <span class="experience-period">Jan '26 – Oct '26</span>
+            <div>
+              <h3>xAI <span>Member of Technical Staff</span></h3>
+              <p><strong>Team:</strong> RL Science &amp; Coding RL Bigrun</p>
+              <p><strong>Focus:</strong> RL scaling, long-horizon RL recipes, and fundamental contributions to Grok 4.5 &amp; 4.6</p>
+            </div>
+          </li>
+          <li class="experience-item">
+            <span class="experience-period">May '25 – Dec '25</span>
+            <div>
+              <h3>Meta AI <span>Research Scientist Intern</span></h3>
+              <p>
+                <strong>Topic:</strong> Theory-driven Efficient Learning for RLVR
+                <span class="detail-separator" aria-hidden="true">·</span>
+                <strong>Advisor:</strong>
+                <a href="https://yuandong-tian.com/" target="_blank" rel="noopener">Dr. Yuandong Tian</a>,
+                <a href="https://zechunliu.com/" target="_blank" rel="noopener">Dr. Zechun Liu</a>,
+                <a href="https://kaishengtai.github.io/" target="_blank" rel="noopener">Dr. Kai Sheng Tai</a>
+              </p>
+            </div>
+          </li>
+          <li class="experience-item">
+            <span class="experience-period">May '24 – Oct '24</span>
+            <div>
+              <h3>Meta AI <span>Research Scientist Intern</span></h3>
+              <p>
+                <strong>Topic:</strong> Efficient Large-scale Pre-Training
+                <span class="detail-separator" aria-hidden="true">·</span>
+                <strong>Advisor:</strong>
+                <a href="https://www.linkedin.com/in/jinwon-lee-6ba13a7/" target="_blank" rel="noopener">Dr. Jinwon Lee</a>
+              </p>
+            </div>
+          </li>
+          <li class="experience-item">
+            <span class="experience-period">May '23 – Sept '23</span>
+            <div>
+              <h3>Lightelligence Inc. <span>Software Research Intern</span></h3>
+              <p>
+                <strong>Topic:</strong> Low-bit Chip-aware Training
+                <span class="detail-separator" aria-hidden="true">·</span>
+                <strong>Advisor:</strong>
+                <a href="https://scholar.google.com/citations?user=tQNVE50AAAAJ&amp;hl=en" target="_blank" rel="noopener">Dr. Weifeng Zhang</a>
+              </p>
+            </div>
+          </li>
+          <li class="experience-item">
+            <span class="experience-period">Jul '22 – Nov '22</span>
+            <div>
+              <h3>Google Brain <span>Student Researcher</span></h3>
+              <p>
+                <strong>Topic:</strong> RL-based Chip Placement
+                <span class="detail-separator" aria-hidden="true">·</span>
+                <strong>Advisor:</strong>
+                <a href="https://research.google/people/joejiang/?&amp;type=google" target="_blank" rel="noopener">Dr. Joe Jiang</a>
+              </p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </details>
 
-                    <hr class="soft">
-                        <button style="border:0px transparent; background-color: transparent;outline:none;" type="button"
-                            class="collapsible" data-toggle="collapse" data-target="#content-experience" id="experience">
-                            <heading>Experience</heading>
-                        </button>
+    <details class="site-section" id="publications" open>
+      <summary><h2>Selected Publications</h2></summary>
+      <div class="section-content" id="content-publications">
+        <p class="section-intro">I have published papers in top conferences in machine learning/ system/computer architecture/design automation, including MLSys, HPCA, NeurIPS, ICCV, COLM, DAC, ICCAD, and TCAD.</p>
+        <div class="paper-list">
+          <article class="paper">
+            <div class="paper-text">
+              <h3>ISO: Isospectral Optimization for RLVR</h3>
+              <p class="paper-authors">
+                <strong>Hanqing Zhu</strong>,
+                Wenyan Cong,
+                Zhizhou Sha,
+                Sagnik Mukherjee,
+                Xinyuan Song,
+                Xiaoxia Wu,
+                Yuandong Tian,
+                Shiwei Liu,
+                David Z. Pan,
+                Zhangyang "Atlas" Wang
+              </p>
+              <p class="paper-venue"><em>arXiv preprint, 2026</em></p>
+              <div class="paper-links">
+                <a href="https://iso-rlvr.github.io/" target="_blank" rel="noopener">Project Page</a>
+                <a href="https://iso-rlvr.github.io/static/ISO.pdf" target="_blank" rel="noopener">PDF</a>
+                <a href="https://github.com/zhuhanqing/ISO" target="_blank" rel="noopener">Code</a>
+                <a href="https://x.com/zhu_hanqing666/status/2124334031013851589" target="_blank" rel="noopener">X post</a>
+              </div>
+              <p class="paper-note"><strong>Summary</strong> — The first RL optimization study to build a framework around spectral inheritance.</p>
+              <div class="paper-note">
+                <p><strong>Impact</strong></p>
+                <ul>
+                  <li>ISO-Merger was used to combine RL specialists for <a href="https://arxiv.org/html/2611.21003v1" target="_blank" rel="noopener">K2-Horizon 375B-A23B</a>.</li>
+                </ul>
+              </div>
+            </div>
+            <a class="paper-figure" href="images/iso_teaser.png">
+              <img src="images/iso_teaser.png" alt="Overview figure for ISO" width="2200" height="1822" loading="lazy" decoding="async">
+            </a>
+          </article>
+          <article class="paper">
+            <div class="paper-text">
+              <h3>The Path Not Taken: RLVR Provably Learns Off the Principals</h3>
+              <p class="paper-authors">
+                <strong>Hanqing Zhu</strong>,
+                Zhenyu Zhang,
+                Hanxian Huang,
+                DiJia Su,
+                Zechun Liu,
+                Jiawei Zhao,
+                Igor Fedorov,
+                Hamed Pirsiavash,
+                Zhizhou Sha,
+                Jinwon Lee,
+                David Z. Pan,
+                Zhangyang Wang<sup>*†</sup>,
+                Yuandong Tian<sup>*†</sup>,
+                Kai Sheng Tai<sup>*†</sup>
+              </p>
+              <p class="paper-venue"><em>Conference on Neural Information Processing Systems (NeurIPS), 2026</em></p>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2511.08567" target="_blank" rel="noopener">Paper</a>
+                <a href="https://hanqing.notion.site/the-path-not-taken" target="_blank" rel="noopener">Blog</a>
+                <a href="https://x.com/zhu_hanqing666/status/1988711214210236833?s=20" target="_blank" rel="noopener">X post</a>
+                <a href="https://www.qbitai.com/2025/11/353414.html" target="_blank" rel="noopener">量子位</a>
+                <a href="https://mp.weixin.qq.com/s/_061xJeE6mvtJDULb2VUUw" target="_blank" rel="noopener">新智元</a>
+              </div>
+              <p class="paper-note">First theory-driven RLVR study and guidance for geometry-aligned RL optimization</p>
+            </div>
+            <a class="paper-figure" href="images/rlvr.jpg">
+              <img src="images/rlvr.jpg" alt="Overview figure for The Path Not Taken" width="2268" height="1327" loading="lazy" decoding="async">
+            </a>
+          </article>
+          <article class="paper">
+            <div class="paper-text">
+              <h3>Can Test-Time Scaling Improve World Foundation Model?</h3>
+              <p class="paper-authors">
+                Wenyan Cong<sup>*</sup>,
+                <strong>Hanqing Zhu<sup>*</sup></strong>,
+                Peihao Wang,
+                Bangya Liu,
+                Dejia Xu,
+                Kevin Wang,
+                David Z. Pan,
+                Yan Wang,
+                Zhiwen Fan,
+                Zhangyang Wang
+              </p>
+              <p class="paper-venue"><em>Conference on Language Modeling (COLM), 2025</em></p>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2503.24320" target="_blank" rel="noopener">Paper</a>
+                <a href="https://github.com/Mia-Cong/SWIFT" target="_blank" rel="noopener">Code</a>
+              </div>
+              <p class="paper-note">First efficient test-time scaling for world foundation model</p>
+            </div>
+            <a class="paper-figure" href="images/swift.png">
+              <img src="images/swift.png" alt="Figure for the SWIFT test-time scaling paper" width="784" height="452" loading="lazy" decoding="async">
+            </a>
+          </article>
+          <article class="paper">
+            <div class="paper-text">
+              <h3>APOLLO: SGD-like Memory, AdamW-level Performance</h3>
+              <p class="paper-authors">
+                <strong>Hanqing Zhu<sup>*</sup></strong>,
+                Zhenyu Zhang<sup>*</sup>,
+                Wenyan Cong,
+                Xi Liu,
+                Sem Park,
+                Vikas Chandra,
+                Bo Long,
+                David Z. Pan,
+                Zhangyang Wang,
+                Jinwon Lee
+              </p>
+              <p class="paper-venue"><em>Conference on Machine Learning and Systems (MLSys), 2025</em></p>
+              <div class="paper-links">
+                <a href="https://mlsys.org/virtual/2025/awards_detail" target="_blank" rel="noopener" class="paper-award">Outstanding Paper Honorable Mention</a>
+                <a href="https://arxiv.org/abs/2412.05270" target="_blank" rel="noopener">Paper</a>
+                <a href="https://github.com/zhuhanqing/APOLLO" target="_blank" rel="noopener">Code</a>
+                <a href="https://news.ycombinator.com/item?id=42473469" target="_blank" rel="noopener">Hacker News</a>
+                <a href="https://github.com/huggingface/transformers/pull/36062" target="_blank" rel="noopener">HuggingFace</a>
+                <a href="https://github.com/hiyouga/LLaMA-Factory/pull/6617" target="_blank" rel="noopener">LLaMA-Factory</a>
+                <a href="https://github.com/FluxML/Optimisers.jl/pull/196" target="_blank" rel="noopener">FluxML</a>
+                <a href="https://github.com/axolotl-ai-cloud/axolotl" target="_blank" rel="noopener">axolotl</a>
+                <a href="https://zhuanlan.zhihu.com/p/26780519812" target="_blank" rel="noopener">机器之心</a>
+              </div>
+              <p class="paper-note">Theory-driven scalable memory-efficient training with new-recording memory efficiency</p>
+            </div>
+            <a class="paper-figure" href="images/apollo_demo_v2.gif">
+              <img src="images/apollo_demo_v2.gif" alt="Animated demonstration of the APOLLO optimizer" width="1706" height="666" loading="lazy" decoding="async">
+            </a>
+          </article>
+          <article class="paper">
+            <div class="paper-text">
+              <h3>PACE: Pacing Operator Learning to Accurate Optical Field Simulation for Complicated Photonic Devices</h3>
+              <p class="paper-authors">
+                <strong>Hanqing Zhu</strong>,
+                Wenyan Cong,
+                Guojin Chen,
+                Shupeng Ning,
+                Ray Chen,
+                Jiaqi Gu,
+                David Z. Pan
+              </p>
+              <p class="paper-venue"><em>Conference on Neural Information Processing Systems (NeurIPS), 2024</em></p>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2411.03527" target="_blank" rel="noopener">Paper</a>
+                <a href="https://github.com/zhuhanqing/PACE-Light" target="_blank" rel="noopener">Code</a>
+              </div>
+              <p class="paper-note">Theory-grounded efficient and fast operator model for scientific simulation</p>
+            </div>
+            <a class="paper-figure" href="images/pace.png">
+              <img src="images/pace.png" alt="Overview figure for PACE" width="819" height="253" loading="lazy" decoding="async">
+            </a>
+          </article>
+          <article class="paper">
+            <div class="paper-text">
+              <h3>Lightening-Transformer: A Dynamically-operated Optically-interconnected Photonic Transformer Accelerator</h3>
+              <p class="paper-authors">
+                <strong>Hanqing Zhu</strong>,
+                Jiaqi Gu,
+                Hanrui Wang,
+                Zixuan Jiang,
+                Zhekai Zhang,
+                Rongxin Tang,
+                Chenghao Feng,
+                Song Han,
+                Ray T. Chen,
+                David Z. Pan
+              </p>
+              <p class="paper-venue"><em>IEEE International Symposium on High Performance Computer Architecture (HPCA), 2024</em></p>
+              <p class="paper-detail">(Acceptance Rate: 18.3%)</p>
+              <div class="paper-links">
+                <a href="https://arxiv.org/abs/2305.19533" target="_blank" rel="noopener">Paper</a>
+                <a href="https://github.com/zhuhanqing/Lightening-Transformer" target="_blank" rel="noopener">Code</a>
+              </div>
+              <p class="paper-note">Hardware-software Co-design; First photonic transformer accelerator</p>
+            </div>
+            <a class="paper-figure" href="images/lightening.png">
+              <img src="images/lightening.png" alt="Architecture diagram for Lightening-Transformer" width="757" height="348" loading="lazy" decoding="async">
+            </a>
+          </article>
+        </div>
+      </div>
+    </details>
 
-                        <div id="content-experience" class="collapse in">
-                        <div style="padding: 20px;">
-                            <ul style="padding-left: 20px; line-height: 1.6; list-style-type: none;">
-                                
-                                <li style="margin-bottom: 0px;">
-                                    <div>
-                                        <span style="font-size: 1.2em; margin-right: 5px;">🚀</span>
-                                        <strong>xAI</strong>
-                                        <span style="color: #ccc; margin: 0 5px;">|</span>
-                                        <span style="color: #666; font-size: 0.9em;">Jan '26 – Present</span>
-                                        <span style="color: #ccc; margin: 0 5px;">|</span>
-                                        <em>Member of Technical Staff</em>
-                                    </div>
-                                    
-                                    <div style="margin-left: 28px; font-size: 0.9em; color: #444;">
-                                        <span style="color: #000; font-weight: 500;">Team:</span> Coding RL Bigrun &amp; RL Science
-                                        &nbsp;&nbsp;<span style="color: #ccc;">|</span>&nbsp;&nbsp;
-                                        <span style="color: #000; font-weight: 500;">Focus:</span> Key contributor to Grok 4.5 &amp; 4.6, Grok Build
-                                    </div>
-                                </li>
+    <details class="site-section" id="honors" open>
+      <summary><h2>Honors &amp; Awards</h2></summary>
+      <div class="section-content" id="content-honors">
+        <ul class="honors-list">
+          <li>SpaceX Performance Award (for contributions to Grok 4.5 and 4.6), <time datetime="2026-09">September 2026</time></li>
+          <li>SpaceX Kickass Award (for contributions to Grok 4.5), <time datetime="2026-07">July 2026</time></li>
+          <li><strong><a href="https://ai4cc.net/" target="_blank" rel="noopener">Best Paper Award</a></strong>, CVPR AI for Content Creation Workshop, 2025</li>
+          <li><strong><a href="https://mlsys.org/virtual/2025/awards_detail" target="_blank" rel="noopener">Honorable Mention Outstanding Paper</a></strong>, MLSys, 2025</li>
+          <li><strong><a href="https://www.sigarch.org/rising-stars-in-machine-learning-systems/" target="_blank" rel="noopener">ML and Systems Rising Stars</a></strong> (38 out of 150+), ML Commons, 2025</li>
+          <li>DAC Ph.D. Forum, DAC 2025</li>
+          <li>ICLR Notable Reviewer, ICLR 2025</li>
+          <li>MLSys Student Travel Award, MLSys 2025</li>
+          <li><strong>Texas ECE Graduate Achievement Award</strong>, UT Austin 2024</li>
+          <li><strong>UT Graduate School Continuing Fellowship Nomination</strong> (1 of 2 nominees in ECE), UT Austin 2024</li>
+          <li><strong>1st Place in IEEE/ACM MLCAD FPGA Macro-Placement Contest</strong>, MLCAD, 2023</li>
+          <li>MLSys Student Travel Award, MLSys 2023</li>
+          <li><strong>Winner of Robert S. Hilbert Memorial Optical Design Competition</strong>, Synopsys, 2022</li>
+          <li>DAC Young Fellow, 2021</li>
+          <li><strong>Shanghai Outstanding Graduate</strong>, 2020</li>
+          <li>Hongyi Scholarship, 2019</li>
+          <li>Outstanding Undergraduate Scholarship, 2019</li>
+          <li>Samsung Scholarship, 2018</li>
+          <li>Zhiyuan College Honors Scholarship, 2018</li>
+          <li>1st Prize, National Mathematical Contest in Modeling, Shanghai Division, 2018</li>
+          <li>Academic Excellence Scholarship, 2017-2019</li>
+        </ul>
+      </div>
+    </details>
 
-                                <li style="margin-bottom: 0px;">
-                                    <div>
-                                        <span style="font-size: 1.2em; margin-right: 5px;">♾️</span>
-                                        <strong>Meta AI</strong>
-                                        <span style="color: #ccc; margin: 0 5px;">|</span>
-                                        <span style="color: #666; font-size: 0.9em;">May '25 – Dec '25</span>
-                                        <span style="color: #ccc; margin: 0 5px;">|</span>
-                                        <em>Research Scientist Intern</em>
-                                    </div>
-                                    
-                                    <div style="margin-left: 28px; font-size: 0.9em; color: #444;">
-                                        <span style="color: #000; font-weight: 500;">Topic:</span> Theory-driven Efficient Learning for RLVR
-                                        &nbsp;&nbsp;<span style="color: #ccc;">|</span>&nbsp;&nbsp;
-                                        <span style="color: #000; font-weight: 500;">Advisor:</span> 
-                                        <a href="https://yuandong-tian.com/" target="_blank">Dr. Yuandong Tian</a>, 
-                                        <a href="https://zechunliu.com/" target="_blank">Dr. Zechun Liu</a>, 
-                                        <a href="https://kaishengtai.github.io/" target="_blank">Dr. Kai Sheng Tai</a>
-                                    </div>
-                                </li>
+    <details class="site-section" id="cats" open>
+      <summary><h2>My Cats</h2></summary>
+      <div class="section-content" id="content-cats">
+        <p>I have two lovely cats :)</p>
+        <div class="cat-photos">
+          <figure>
+            <img src="images/Fog.jpeg" alt="Fubao" width="1024" height="768" loading="lazy" decoding="async">
+            <figcaption>Fubao</figcaption>
+          </figure>
+          <figure>
+            <img src="images/meimei.jpeg" alt="Meimei" width="1024" height="768" loading="lazy" decoding="async">
+            <figcaption>Meimei</figcaption>
+          </figure>
+        </div>
+      </div>
+    </details>
+  </main>
 
-                                <li style="margin-bottom: 0px;">
-                                    <div>
-                                        <span style="font-size: 1.2em; margin-right: 5px;">♾️</span>
-                                        <strong>Meta AI</strong>
-                                        <span style="color: #ccc; margin: 0 5px;">|</span>
-                                        <span style="color: #666; font-size: 0.9em;">May '24 – Oct '24</span>
-                                        <span style="color: #ccc; margin: 0 5px;">|</span>
-                                        <em>Research Scientist Intern</em>
-                                    </div>
-                                    
-                                    <div style="margin-left: 28px; font-size: 0.9em; color: #444;">
-                                        <span style="color: #000; font-weight: 500;">Topic:</span> Efficient Large-scale Pre-Training
-                                        &nbsp;&nbsp;<span style="color: #ccc;">|</span>&nbsp;&nbsp;
-                                        <span style="color: #000; font-weight: 500;">Advisor:</span> 
-                                        <a href="https://www.linkedin.com/in/jinwon-lee-6ba13a7/" target="_blank">Dr. Jinwon Lee</a>
-                                    </div>
-                                </li>
+  <footer class="site-footer">
+    <div class="visitor-map">
+      <script id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=72qgM-C7kXHaQ68I9qs8LjQW8PEcx3rdNEjji-rUzsA&amp;cl=ffffff&amp;w=a"></script>
+    </div>
+    <p>This template is a modification to Jon Barron's <a href="https://jonbarron.info/" target="_blank" rel="noopener">website</a> and Rishab Khincha's <a href="https://rishabkhincha.github.io/" target="_blank" rel="noopener">website</a>.</p>
+  </footer>
 
-                                <li style="margin-bottom: 0px;">
-                                    <div>
-                                        <span style="font-size: 1.2em; margin-right: 8px;">💡</span>
-                                        <strong>Lightelligence Inc.</strong>
-                                        <span style="color: #ccc; margin: 0 5px;">|</span>
-                                        <span style="color: #666; font-size: 0.9em;">May '23 – Sept '23</span>
-                                        <span style="color: #ccc; margin: 0 5px;">|</span>
-                                        <em>Software Research Intern</em>
-                                    </div>
-                                    
-                                    <div style="margin-left: 28px; font-size: 0.9em; color: #444;">
-                                        <span style="color: #000; font-weight: 500;">Topic:</span> Low-bit Chip-aware Training
-                                        &nbsp;&nbsp;<span style="color: #ccc;">|</span>&nbsp;&nbsp;
-                                        <span style="color: #000; font-weight: 500;">Advisor:</span> 
-                                        <a href="https://scholar.google.com/citations?user=tQNVE50AAAAJ&hl=en" target="_blank">Dr. Weifeng Zhang</a>
-                                    </div>
-                                </li>
+  <script>
+    function openLinkedSection(hash) {
+      const section = document.getElementById(hash.slice(1))?.closest('details');
+      if (section) section.open = true;
+    }
 
-                                <li style="margin-bottom: 0px;">
-                                    <div>
-                                        <span style="font-size: 1.2em; margin-right: 5px;">🧠</span>
-                                        <strong>Google Brain</strong>
-                                        <span style="color: #ccc; margin: 0 5px;">|</span>
-                                        <span style="color: #666; font-size: 0.9em;">Jul '22 – Nov '22</span>
-                                        <span style="color: #ccc; margin: 0 5px;">|</span>
-                                        <em>Student Researcher</em>
-                                    </div>
-                                    
-                                    <div style="margin-left: 28px; font-size: 0.9em; color: #444;">
-                                        <span style="color: #000; font-weight: 500;">Topic:</span> RL-based Chip Placement
-                                        &nbsp;&nbsp;<span style="color: #ccc;">|</span>&nbsp;&nbsp;
-                                        <span style="color: #000; font-weight: 500;">Advisor:</span> 
-                                        <a href="https://research.google/people/joejiang/?&type=google" target="_blank">Dr. Joe Jiang</a>
-                                    </div>
-                                </li>
+    for (const link of document.querySelectorAll('a[href^="#"]')) {
+      link.addEventListener('click', () => openLinkedSection(link.hash));
+    }
 
-                            </ul>
-                        </div>
-                    </div>
-                    <hr class="soft">
-                    <!-- Publications -->
-
-                    <button style="border:0px transparent; background-color: transparent;outline:none;" type="button"
-                        class="collapsible" data-toggle="collapse" data-target="#content-publications"
-                        id="publications">
-                        <heading>Selected Publications</heading>
-                    </button>
-                    <div id="content-publications" class="collapse in">
-                        <p style="margin-bottom: 10px; line-height: 1.5; margin-left: 10px; margin-top: 10px;">
-                                I have published papers in top conferences in machine learning/ system/computer architecture/design automation, including MLSys, HPCA, NeurIPS, ICCV, COLM, DAC, ICCAD, and TCAD.
-                            </p>
-                        
-
-                        <table border=0 class="bg_colour"
-                            style="padding:20px;width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-                            <tbody>
-
-                                <tr>
-                                    <td style="padding:10px;width:45%;vertical-align:middle">
-                                        <div class="one" style="display:flex;align-items:center;height:100%;width:100%;">
-                                            <a href="images/iso_teaser.png">
-                                                <img src='images/iso_teaser.png' class="hoverZoomLink" style="width: 100%; vertical-align:middle;">
-                                            </a>
-                                        </div>
-                                    </td>
-                                    <td style="padding:20px;width:55%;vertical-align:top">
-                                        <papertitle>ISO: Isospectral Optimization for RLVR</papertitle>
-                                        <br>
-                                        <strong>Hanqing Zhu</strong>,&nbsp
-                                        Wenyan Cong,&nbsp
-                                        Zhizhou Sha,&nbsp
-                                        Sagnik Mukherjee,&nbsp
-                                        Xinyuan Song,&nbsp
-                                        Xiaoxia Wu,&nbsp
-                                        Yuandong Tian,&nbsp
-                                        Shiwei Liu,&nbsp
-                                        David Z. Pan,&nbsp
-                                        Zhangyang "Atlas" Wang
-                                        <br>
-                                        <em>Release soon</em>
-                                        <br>
-                                        <a href="https://iso-rlvr.github.io/" target="_blank">Project Page</a> /
-                                        <a href="https://iso-rlvr.github.io/static/ISO.pdf" target="_blank">PDF</a> /
-                                        <a href="https://github.com/zhuhanqing/ISO" target="_blank">Code</a>
-                                    </td>
-                                </tr>
-
-                                <tr>
-                                    <td style="padding:10px;width:45%;vertical-align:middle">
-                                        <div class="one" style="display:flex;align-items:center;height:100%;width:100%;">
-                                            <a href="images/rlvr.jpg">
-                                                <img src='images/rlvr.jpg' class="hoverZoomLink" style="width: 100%; vertical-align:middle;">
-                                            </a>
-                                        </div>
-                                    </td>
-                                    <td style="padding:20px;width:55%;vertical-align:top">
-                                        <papertitle>The Path Not Taken: RLVR Provably Learns Off the Principals</papertitle> (<a
-                                            href="https://arxiv.org/abs/2511.08567" target="_blank">Arxiv</a>)
-                                        <br>
-                                        <strong>Hanqing Zhu</strong>,&nbsp 
-                                            Zhenyu Zhang,&nbsp 
-                                            Hanxian Huang,&nbsp 
-                                            DiJia Su,&nbsp 
-                                            Zechun Liu,&nbsp 
-                                            Jiawei Zhao,&nbsp 
-                                            Igor Fedorov,&nbsp 
-                                            Hamed Pirsiavash,&nbsp 
-                                            Zhizhou Sha,&nbsp 
-                                            Jinwon Lee,&nbsp 
-                                            David Z. Pan,&nbsp 
-                                            Zhangyang Wang<sup>*†</sup>,&nbsp 
-                                            Yuandong Tian<sup>*†</sup>,&nbsp 
-                                            Kai Sheng Tai<sup>*†</sup>
-                                            <br>
-                                        <em>Arxiv 2025. NeurIPS 2025 Workshop on Efficient Reasoning (Spotlight)</em>
-                                        <br>
-                                        <br>
-                                        [
-                                            <a href="https://arxiv.org/abs/2511.08567" target="_blank">Paper</a> /
-                                            <a href="https://hanqing.notion.site/the-path-not-taken" target="_blank">Blog</a> /
-                                            <a href="https://x.com/zhu_hanqing666/status/1988711214210236833?s=20" target="_blank">X post</a> /
-                                            <a href="https://www.qbitai.com/2025/11/353414.html" target="_blank">量子位</a> /
-                                            <a href="https://mp.weixin.qq.com/s/_061xJeE6mvtJDULb2VUUw" target="_blank">新智元</a>
-                                            ]
-                                            <br>
-                                            <span style="color:brown">First theory-driven RLVR study and guidance for geometry-aligned RL optimization</span>
-                                            <br>
-                                    </td>
-                                </tr>
-                                
-                                <tr>
-                                <td style="padding:10px;width:45%;vertical-align:middle">
-                                    <div class="one" style="display:flex;align-items:center;height:100%;width:100%;">
-                                        <a href="images/swift.png">
-                                            <img src='images/swift.png' class="hoverZoomLink" style="width: 100%; vertical-align:middle;">
-                                        </a>
-                                    </div>
-                                </td>
-
-                                <td style="padding:20px;width:55%;vertical-align:top">
-                                    <papertitle>Can Test-Time Scaling Improve World Foundation Model?</papertitle> 
-                                    (<a href="https://arxiv.org/abs/2503.24320" target="_blank">Arxiv</a>)
-                                    <br>
-                                    
-                                    Wenyan Cong<sup>*</sup>,&nbsp 
-                                    <strong>Hanqing Zhu<sup>*</sup></strong>,&nbsp 
-                                    Peihao Wang,&nbsp 
-                                    Bangya Liu,&nbsp 
-                                    Dejia Xu,&nbsp 
-                                    Kevin Wang,&nbsp 
-                                    David Z. Pan,&nbsp 
-                                    Yan Wang,&nbsp 
-                                    Zhiwen Fan,&nbsp 
-                                    Zhangyang Wang
-                                    <br>
-                                    
-                                    <em>Conference on Language Modeling (COLM), 2025</em>
-                                    <br>
-                                    <br>
-
-                                    [
-                                    <a href="https://arxiv.org/abs/2503.24320" target="_blank">Paper</a> /
-                                    <a href="https://github.com/Mia-Cong/SWIFT" target="_blank">Code</a>
-                                    ]
-                                    <br>
-
-                                    <span style="color:brown">First efficient test-time scaling for world foundation model</span>
-                                    <br>
-                                </td>
-                            </tr>
-
-                                <tr>
-                                    <td style="padding:10px;width:45%;vertical-align:middle">
-                                        <div class="one" style="display:flex;align-items:center;height:100%;width:100%;">
-                                            <a href="images/apollo_demo_v2.gif">
-                                                <img src='images/apollo_demo_v2.gif' class="hoverZoomLink" style="width: 100%; vertical-align:middle;">
-                                            </a>
-                                        </div>
-                                    </td>
-
-                                    <td style="padding:20px;width:55%;vertical-align:top">
-                                        <papertitle>APOLLO: SGD-like Memory, AdamW-level Performance</papertitle> 
-                                        (<a href="https://arxiv.org/abs/2412.05270" target="_blank">Arxiv</a>)
-                                        <br>
-                                        
-                                        <strong>Hanqing Zhu<sup>*</sup></strong>,&nbsp 
-                                        Zhenyu Zhang<sup>*</sup>,&nbsp 
-                                        Wenyan Cong,&nbsp 
-                                        Xi Liu,&nbsp 
-                                        Sem Park,&nbsp 
-                                        Vikas Chandra,&nbsp 
-                                        Bo Long,&nbsp 
-                                        David Z. Pan,&nbsp 
-                                        Zhangyang Wang,&nbsp 
-                                        Jinwon Lee
-                                        <br>
-                                        
-                                        <em>Conference on Machine Learning and Systems (MLSys), 2025</em>
-                                        <br>
-                                        <br>
-
-                                        [
-                                        <a href="https://mlsys.org/virtual/2025/awards_detail" target="_blank" style="color:#d9534f; font-weight:bold;">🏆 Outstanding Paper Honorable Mention</a> /
-                                        <a href="https://arxiv.org/abs/2412.05270" target="_blank">Paper</a> /
-                                        <a href="https://github.com/zhuhanqing/APOLLO" target="_blank">Code</a> /
-                                        <a href="https://news.ycombinator.com/item?id=42473469" target="_blank">Hacker News</a> /
-                                        <a href="https://github.com/huggingface/transformers/pull/36062" target="_blank">HuggingFace</a> /
-                                        <a href="https://github.com/hiyouga/LLaMA-Factory/pull/6617" target="_blank">LLaMA-Factory</a> /
-                                        <a href="https://github.com/FluxML/Optimisers.jl/pull/196" target="_blank">FluxML</a> /
-                                        <a href="https://github.com/axolotl-ai-cloud/axolotl" target="_blank">axolotl</a> /
-                                        <a href="https://zhuanlan.zhihu.com/p/26780519812" target="_blank">机器之心</a>
-                                        ]
-                                        <br>
-
-                                        <span style="color:brown">Theory-driven scalable memory-efficient training with new-recording memory efficiency</span>
-                                        <br>
-                                    </td>
-                                </tr>
-
-                            <tr>
-                                <td style="padding:10px;width:45%;vertical-align:middle">
-                                    <div class="one" style="display:flex;align-items:center;height:100%;width:100%;">
-                                        <a href="images/pace.png">
-                                            <img src='images/pace.png' class="hoverZoomLink" style="width: 100%; vertical-align:middle;">
-                                        </a>
-                                    </div>
-                                </td>
-
-                                <td style="padding:20px;width:55%;vertical-align:top">
-                                    <papertitle>PACE: Pacing Operator Learning to Accurate Optical Field Simulation for Complicated Photonic Devices</papertitle> 
-                                    (<a href="https://arxiv.org/abs/2411.03527" target="_blank">Arxiv</a>)
-                                    <br>
-                                    
-                                    <strong>Hanqing Zhu</strong>,&nbsp 
-                                    Wenyan Cong,&nbsp 
-                                    Guojin Chen,&nbsp 
-                                    Shupeng Ning,&nbsp 
-                                    Ray Chen,&nbsp 
-                                    Jiaqi Gu,&nbsp 
-                                    David Z. Pan
-                                    <br>
-                                    
-                                    <em>Conference on Neural Information Processing Systems (NeurIPS), 2024</em>
-                                    <br>
-                                    <br>
-
-                                    [
-                                    <a href="https://arxiv.org/abs/2411.03527" target="_blank">Paper</a> /
-                                    <a href="https://github.com/zhuhanqing/PACE-Light" target="_blank">Code</a>
-                                    ]
-                                    <br>
-
-                                    <span style="color:brown">Theory-grounded efficient and fast operator model for scientific simulation</span>
-                                    <br>
-                                </td>
-                            </tr>
-
-                            <tr>
-                                <td style="padding:10px;width:45%;vertical-align:middle">
-                                    <div class="one" style="display:flex;align-items:center;height:100%;width:100%;">
-                                        <a href="images/lightening.png">
-                                            <img src='images/lightening.png' class="hoverZoomLink" style="width: 100%; vertical-align:middle;">
-                                        </a>
-                                    </div>
-                                </td>
-
-                                <td style="padding:20px;width:55%;vertical-align:top">
-                                    <papertitle>Lightening-Transformer: A Dynamically-operated Optically-interconnected Photonic Transformer Accelerator</papertitle> 
-                                    (<a href="https://arxiv.org/abs/2305.19533" target="_blank">Arxiv</a>)
-                                    <br>
-                                    
-                                    <strong>Hanqing Zhu</strong>,&nbsp 
-                                    Jiaqi Gu,&nbsp 
-                                    Hanrui Wang,&nbsp 
-                                    Zixuan Jiang,&nbsp 
-                                    Zhekai Zhang,&nbsp 
-                                    Rongxin Tang,&nbsp 
-                                    Chenghao Feng,&nbsp 
-                                    Song Han,&nbsp 
-                                    Ray T. Chen,&nbsp 
-                                    David Z. Pan
-                                    <br>
-                                    
-                                    <em>IEEE International Symposium on High Performance Computer Architecture (HPCA), 2024</em>
-                                    <br>
-                                    (Acceptance Rate: 18.3%)
-                                    <br>
-                                    <br>
-
-                                    [
-                                    <a href="https://arxiv.org/abs/2305.19533" target="_blank">Paper</a> /
-                                    <a href="https://github.com/zhuhanqing/Lightening-Transformer" target="_blank">Code</a>
-                                    ]
-                                    <br>
-
-                                    <span style="color:brown">Hardware-software Co-design; First photonic transformer accelerator</span>
-                                    <br>
-                                </td>
-                            </tr>
-
-                            </tbody>
-                        </table>
-                    </div>
-
-                    <hr class="soft">
-                        <button style="border:0px transparent; background-color: transparent;outline:none;" type="button"
-                            class="collapsible" data-toggle="collapse" data-target="#content-honors" id="honors">
-                            <heading>Honors & Awards</heading>
-                        </button>
-
-                        <div id="content-honors" class="collapse in">
-                            <div style="padding: 20px;">
-                                <ul style="padding-left: 20px; line-height: 1.6;">
-                                    
-                                    <li style="padding-top:5px">
-                                        <span style="background: #d6eef8;">
-                                            <a href="https://ai4cc.net/" target="_blank">Best Paper Award</a>
-                                        </span>, CVPR AI for Content Creation Workshop, 2025
-                                    </li>
-
-                                    <li style="padding-top:5px">
-                                        <span style="background: #d6eef8;">
-                                            <a href="https://mlsys.org/virtual/2025/awards_detail" target="_blank">Honorable Mention Outstanding Paper</a>
-                                        </span>, MLSys, 2025
-                                    </li>
-
-                                    <li style="padding-top:5px">
-                                        <span style="background: #d6eef8;">
-                                            <a href="https://www.sigarch.org/rising-stars-in-machine-learning-systems/" target="_blank">ML and Systems Rising Stars</a>
-                                        </span> (38 out of 150+), ML Commons, 2025
-                                    </li>
-
-                                    <li style="padding-top:5px">
-                                        DAC Ph.D. Forum, DAC 2025
-                                    </li>
-                                    <li style="padding-top:5px">
-                                        ICLR Notable Reviewer, ICLR 2025
-                                    </li>
-                                    <li style="padding-top:5px">
-                                        MLSys Student Travel Award, MLSys 2025
-                                    </li>
-
-                                    <li style="padding-top:5px">
-                                        <span style="background: #d6eef8;">Texas ECE Graduate Achievement Award</span>, UT Austin 2024
-                                    </li>
-
-                                    <li style="padding-top:5px">
-                                        <span style="background: #d6eef8;">UT Graduate School Continuing Fellowship Nomination</span> (1 of 2 nominees in ECE), UT Austin 2024
-                                    </li>
-
-                                    <li style="padding-top:5px">
-                                        <span style="background: #d6eef8;">1st Place in IEEE/ACM MLCAD FPGA Macro-Placement Contest</span>, MLCAD, 2023
-                                    </li>
-
-                                    <li style="padding-top:5px">
-                                        MLSys Student Travel Award, MLSys 2023
-                                    </li>
-
-                                    <li style="padding-top:5px">
-                                        <span style="background: #d6eef8;">Winner of Robert S. Hilbert Memorial Optical Design Competition</span>, Synopsys, 2022
-                                    </li>
-
-                                    <li style="padding-top:5px">
-                                        DAC Young Fellow, 2021
-                                    </li>
-
-                                    <li style="padding-top:5px">
-                                        <span style="background: #d6eef8;">Shanghai Outstanding Graduate</span>, 2020
-                                    </li>
-
-                                    <li style="padding-top:5px">Hongyi Scholarship, 2019</li>
-                                    <li style="padding-top:5px">Outstanding Undergraduate Scholarship, 2019</li>
-                                    <li style="padding-top:5px">Samsung Scholarship, 2018</li>
-                                    <li style="padding-top:5px">Zhiyuan College Honors Scholarship, 2018</li>
-                                    <li style="padding-top:5px">1st Prize, National Mathematical Contest in Modeling, Shanghai Division, 2018</li>
-                                    <li style="padding-top:5px">Academic Excellence Scholarship, 2017-2019</li>
-                                </ul>
-                            </div>
-                        </div>
-                        <hr class="soft">
-                        <button style="border:0px transparent; background-color: transparent;outline:none;" type="button"
-                            class="collapsible" data-toggle="collapse" data-target="#content-cats" id="cats">
-                            <heading>My Cats</heading>
-                        </button>
-
-                        <div id="content-cats" class="collapse in">
-                            <div style="padding: 20px; text-align: center;">
-                                <p style="margin-bottom: 20px;">I have two lovely cats :)</p>
-                                
-                                <div style="display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
-                                    
-                                    <figure style="display: inline-block; margin: 0;">
-                                        <img src="images/Fog.jpeg" alt="Fubao" style="height: 200px; object-fit: cover; border-radius: 10px;">
-                                        <figcaption style="margin-top: 5px; color: gray;">Fubao</figcaption>
-                                    </figure>
-
-                                    <figure style="display: inline-block; margin: 0;">
-                                        <img src="images/meimei.jpeg" alt="Meimei" style="height: 200px; object-fit: cover; border-radius: 10px;">
-                                        <figcaption style="margin-top: 5px; color: gray;">Meimei</figcaption>
-                                    </figure>
-                                    
-                                </div>
-                            </div>
-                        </div>
-
-                </td>
-            </tr>
-
-
-            <tr>
-                <td style="padding:0px">
-                    <div>
-                        <script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=72qgM-C7kXHaQ68I9qs8LjQW8PEcx3rdNEjji-rUzsA&cl=ffffff&w=a"></script>
-                    </div>
-                </td>
-            </tr>
-
-            <tr>
-                <td>
-                    <br>
-                    <br>
-                    <div>
-                        <p>This template is a modification to Jon Barron's <a href="https://jonbarron.info/"
-                                target="_blank">website</a> and Rishab Khincha's <a
-                                href="https://rishabkhincha.github.io/" target="_blank">website</a>.
-                        </p>
-                    </div>
-                </td>
-            </tr>
-            <tr>
-                <td>
-                    <p></p>
-                </td>
-            </tr>
-    </table>
-
+    window.addEventListener('hashchange', () => openLinkedSection(window.location.hash));
+    openLinkedSection(window.location.hash);
+  </script>
 </body>
-
 </html>
